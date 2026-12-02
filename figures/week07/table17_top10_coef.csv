@@ -1,0 +1,11 @@
+﻿변수,그룹,계수(표준화),오즈비
+Medical_History_26_3,의료이력,1.544,4.685
+Medical_History_26_2,의료이력,0.992,2.695
+BMI,신체정보,-0.775,0.461
+Medical_History_25_2,의료이력,0.742,2.101
+Medical_History_17_3,의료이력,0.566,1.762
+Medical_History_17_2,의료이력,0.474,1.607
+Medical_History_15,의료이력,0.425,1.53
+Medical_History_30_3,의료이력,-0.421,0.657
+Medical_History_4,의료이력,0.391,1.478
+Medical_History_23_3,의료이력,0.335,1.397
